@@ -1,8 +1,8 @@
-defmodule HailotrackingTest do
+defmodule HailoTrackingTest do
   use ExUnit.Case
-  doctest Hailotracking
+  doctest HailoTracking
 
   test "greets the world" do
-    assert Hailotracking.hello() == :world
+    assert HailoTracking.hello() == :world
   end
 end
